@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta name="description" content="How Spendwise for Android stores financial records, handles sharing and reminders, and uses Google AdMob and consent controls.">
+  <title>Privacy Policy · Spendwise for Android</title>
+  <style>
+    :root { color-scheme:light dark; --bg:#fff; --ink:#211c30; --body:#474253; --muted:#696277;
+      --accent:#60429a; --line:#e5dfef; --tint:#f5f2fc; }
+    * { box-sizing:border-box }
+    body { margin:0; background:var(--bg); color:var(--body); font:1.04rem/1.72 system-ui,sans-serif; overflow-wrap:anywhere }
+    header, main, footer { max-width:70rem; margin:auto; padding-inline:clamp(1.2rem,5vw,4rem) }
+    .brand, footer { display:flex; align-items:center; gap:.7rem; flex-wrap:wrap }
+    .brand { padding-block:1.45rem; border-bottom:1px solid var(--line); color:var(--ink); font-size:1.28rem; font-weight:750; letter-spacing:-.035em }
+    .brand span { margin-left:auto; font-size:.86rem; font-weight:500; letter-spacing:0; color:var(--muted) }
+    h1,h2,strong { color:var(--ink) }
+    h1 { font:normal clamp(2.8rem,7vw,5rem)/1.04 Georgia,serif; letter-spacing:-.055em; margin:clamp(2rem,5vw,4rem) 0 1rem }
+    .meta,footer { font-size:.9rem; color:var(--muted) }
+    .meta { margin:0 0 2rem }
+    .summary { background:var(--tint); border-radius:1rem; padding:clamp(1.2rem,3vw,2rem); display:grid; grid-template-columns:1fr 1fr; gap:2rem }
+    .summary p { margin:0 }
+    .summary strong { display:block; color:var(--accent); margin-bottom:.35rem }
+    main { display:grid; grid-template-columns:13rem minmax(0,1fr); gap:clamp(2rem,6vw,6rem); margin-block:3rem }
+    nav { align-self:start; position:sticky; top:1.5rem; font-size:.93rem }
+    nav b { display:block; font-size:.74rem; text-transform:uppercase; letter-spacing:.12em; margin-bottom:.7rem }
+    nav a { display:block; text-decoration:none; padding:.35rem 0 }
+    a { color:var(--accent); text-underline-offset:.2em }
+    a:hover { text-decoration:underline; text-decoration-thickness:2px }
+    :focus-visible { outline:3px solid var(--accent); outline-offset:4px }
+    section { scroll-margin-top:1.5rem }
+    section + section { margin-top:2.1rem; padding-top:2.1rem; border-top:1px solid var(--line) }
+    h2 { margin:0 0 .9rem; font-size:clamp(1.4rem,3vw,1.8rem); line-height:1.24; letter-spacing:-.035em }
+    p { margin:.8rem 0 }
+    ul { padding-left:1.25rem }
+    li { padding-left:.25rem; margin:.5rem 0 }
+    li::marker { color:var(--accent) }
+    footer { justify-content:space-between; padding-block:1.4rem; border-top:1px solid var(--line) }
+    @media (max-width:48rem) {
+      main,.summary { grid-template-columns:1fr; gap:1.35rem }
+      main { margin-block:1.8rem }
+      nav { position:static; padding-bottom:1rem; border-bottom:1px solid var(--line) }
+      nav a { display:inline-block; margin-right:1rem; text-decoration:underline; padding-block:.5rem }
+    }
+    @media (prefers-color-scheme:dark) {
+      :root { --bg:#17141e; --ink:#faf7ff; --body:#d9d4e2; --muted:#c2b9d0; --accent:#ccb6ff; --line:#40394d; --tint:#292237 }
+    }
+    @media print {
+      :root { --bg:white; --ink:black; --body:#222; --muted:#444; --accent:#342655; --line:#ddd; --tint:white }
+      body { font-size:10.5pt }
+      nav,footer a { display:none }
+      main { display:block; margin-block:1rem }
+      header,main,footer { padding:0 }
+      h1 { font-size:32pt; margin-top:1rem }
+      h2 { break-after:avoid; font-size:16pt }
+      li,p { orphans:3; widows:3 }
+    }
+  </style>
+</head>
+<body id="top">
+  <header>
+    <div class="brand">
+      <svg width="38" height="38" viewBox="0 0 108 108" aria-hidden="true">
+        <rect width="108" height="108" rx="20" fill="#6750a4"/>
+        <path fill="white" d="M26 38Q26 30 34 30H77Q84 30 84 38V75Q84 82 77 82H31Q24 82 24 75V40Q24 38 26 38Z"/>
+        <path fill="#6750a4" d="M31 38H78V43H31ZM69 51H84V64H69Q62 64 62 57Q62 51 69 51ZM35 72V60H41V72ZM45 72V54H51V72ZM55 72V47H61V72Z"/>
+        <circle cx="69" cy="57.5" r="2.5" fill="white"/>
+      </svg>
+      Spendwise <span>Android app</span>
+    </div>
+    <h1>Privacy Policy</h1>
+    <p class="meta">Nilesh Kumar · Last updated <time datetime="2026-12-30">30 December 2026</time></p>
+    <div class="summary">
+      <p><strong>Your financial records</strong>Spendwise stores your entries on your device. You can track expenses offline without an account. Spendwise does not send your records to Google for ad targeting.</p>
+      <p><strong>Advertising and consent</strong>In versions with ads, Google services process device and usage information separately from your records. Your location and choices can affect which ads you see.</p>
+    </div>
+  </header>
+  <main>
+    <nav aria-label="Policy sections">
+      <b>On this page</b>
+      <a href="#records">Financial records</a>
+      <a href="#sharing">Sharing and backups</a>
+      <a href="#security">Security and reminders</a>
+      <a href="#advertising">Google advertising</a>
+      <a href="#choices">Privacy choices</a>
+      <a href="#deletion">Retention and deletion</a>
+      <a href="#contact">Contact and requests</a>
+    </nav>
+    <article>
+      <section id="records">
+        <h2>Financial records</h2>
+        <p>This policy covers Spendwise for Android (com.nileshkumar.spendwise), developed by Nilesh Kumar. Advertising features may not be enabled in every version.</p>
+        <p>Spendwise uses information you enter or import to calculate totals, show spending trends, track budgets and plans, and prepare reminders and reports. It stores the following in local app preferences:</p>
+        <ul>
+          <li>Income and expenses, including amounts, dates, categories, notes and payment method labels.</li>
+          <li>Monthly and category budgets, custom category names, savings goals, contributions, recurring bills, debts, instalments and due dates.</li>
+          <li>Shared expense details, including names or labels you enter for participants, who paid and settlement status.</li>
+          <li>Preferences such as currency, theme, onboarding status, reminder settings and privacy lock settings.</li>
+        </ul>
+        <p>Spendwise does not connect to your bank, read your SMS messages or import your contacts. Payment methods are labels, not payment credentials. Avoid entering card numbers, banking passwords or other secrets in notes.</p>
+      </section>
+      <section id="sharing">
+        <h2>Sharing and backups</h2>
+        <p>Spendwise has no developer-operated account or cloud sync service for your records. Information can leave the device in other ways:</p>
+        <ul>
+          <li><strong>Exports and reports.</strong> When you choose to share, Spendwise opens the Android share menu. A CSV export includes transaction details and notes. A weekly report includes spending totals and insights.</li>
+          <li><strong>Manual backups.</strong> A backup contains transaction and planning records, including participant names, budgets, category settings and currency. It does not include your Spendwise PIN. Import and restore read text you paste into the app.</li>
+          <li><strong>Android backup and transfer.</strong> Depending on your device, Android settings and backup provider, app preferences may be backed up or copied to another device and restored later. This can include financial records and lock settings.</li>
+        </ul>
+        <p>Exports, reports and manual backups are readable text, not password-protected files. Choose recipients carefully. Apps and services you select may store or forward copies under their own policies.</p>
+      </section>
+      <section id="security">
+        <h2>Security and reminders</h2>
+        <p>Spendwise relies on Android’s app storage protections. The optional four-digit PIN controls access when the app opens. The PIN itself is stored as text in app preferences. Spendwise does not add a separate layer of encryption to the PIN or financial records. Use a secure device lock and protect your backups.</p>
+        <p>If you enable biometric unlock, Android handles authentication and returns the result to Spendwise. Android may offer your device credential as a fallback. Spendwise does not receive your fingerprint or facial template.</p>
+        <p>For local bill and payment reminders, Spendwise uses Android alarms and may request notification permission. Reminder text can include a bill or debt name and may appear on your lock screen. Control notification visibility in Android settings. Previously scheduled reminders may still appear after you change a record or turn off reminders in the app.</p>
+      </section>
+      <section id="advertising">
+        <h2>Google advertising</h2>
+        <p>Ad-enabled versions use Google AdMob to show a banner on Home. Spendwise does not attach your transactions, amounts, notes, budgets, participant names or other financial records to ad requests.</p>
+        <p>Google’s Mobile Ads SDK automatically collects and shares data for advertising, measurement, analytics and fraud prevention. Depending on your device, settings and applicable privacy choices, Google and advertising partners may process:</p>
+        <ul>
+          <li><strong>IP address</strong> to estimate general location, such as a city or region. Spendwise does not request GPS location permission.</li>
+          <li><strong>Interactions</strong> such as app launches, taps, ad impressions, clicks and video views.</li>
+          <li><strong>Diagnostics</strong> such as crash logs, startup times, hangs and energy use.</li>
+          <li><strong>Identifiers</strong> such as the Android advertising ID, app set ID and, where applicable, identifiers associated with accounts signed in on the device. App set ID is for non-advertising uses such as analytics and fraud prevention.</li>
+        </ul>
+        <p>Google states that the Mobile Ads SDK encrypts data in transit using TLS. This does not encrypt your local records or exported text. See <a href="https://developers.google.com/admob/android/privacy/play-data-disclosure">Google’s SDK data disclosure</a>, <a href="https://policies.google.com/technologies/partner-sites">how Google uses information from partner apps</a> and the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+      </section>
+      <section id="choices">
+        <h2>Privacy choices</h2>
+        <p>When advertising is enabled, Spendwise checks your consent status through Google’s User Messaging Platform (UMP) after you reach the unlocked Home screen. Google may process network and device information to determine which privacy message applies, even if no ad is shown. UMP stores consent signals on your device and can use previous choices.</p>
+        <p>Spendwise presents a form when required and checks whether Google permits an ad request. If the check fails or an ad request is not permitted, Spendwise skips the banner. You can continue tracking expenses.</p>
+        <ul>
+          <li><strong>Review or withdraw choices.</strong> When required, open Settings → About → Ad privacy options. Use the form to review available partners and change consent or opt-out choices. If the check failed, you may see “Retry ad privacy check” instead.</li>
+          <li><strong>Control personalization.</strong> Depending on your region and choices, Google may serve personalized, non-personalized or limited ads. Declining personalization does not necessarily remove all ads or stop all data processing.</li>
+          <li><strong>Manage identifiers.</strong> Search Android settings for “Ads” to reset or delete your advertising ID where supported. This does not remove other identifiers or previously collected data. You can also review <a href="https://myadcenter.google.com/">Google My Ad Center</a> for eligible Google account settings.</li>
+        </ul>
+      </section>
+      <section id="deletion">
+        <h2>Retention and deletion</h2>
+        <p>Spendwise does not automatically expire financial records. They remain in local app storage until you delete them, replace them through a restore, or remove the app’s data.</p>
+        <ul>
+          <li><strong>Individual records:</strong> Swipe a transaction from right to left to delete it. Use the item menu in Plans to delete a plan. Deleting a recurring bill does not erase transactions already created from it.</li>
+          <li><strong>All local data:</strong> In Android settings, open Apps → Spendwise → Storage → Clear storage or Clear data, or uninstall the app. Menu names vary. This removes local records and preferences, including the PIN. Clearing the cache alone does not delete your records.</li>
+          <li><strong>Other copies:</strong> Separately delete exports, messages and backups from their storage locations. Review Android backup settings to manage saved copies. Restoring a backup can bring deleted information back.</li>
+        </ul>
+        <p>Deleting local data does not delete information already processed by Google, advertising partners or recipients you chose. Their retention periods depend on their purposes and policies. See <a href="https://policies.google.com/technologies/retention">Google’s retention practices</a> and <a href="https://myaccount.google.com/data-and-privacy">Google Account data and privacy controls</a>.</p>
+      </section>
+      <section id="contact">
+        <h2>Contact and requests</h2>
+        <p>For questions or privacy requests, contact <strong>Nilesh Kumar</strong>, the developer of Spendwise, in India at <a href="mailto:nileshkumar3291@gmail.com">nileshkumar3291@gmail.com</a>.</p>
+        <p>If you email support, your address, message and attachments are shared with the developer and processed by email providers to handle your request. Copies may remain in email records. Do not send your PIN, backup or transaction history.</p>
+        <p>Depending on where you live, you may have rights to access, correct, delete or restrict use of personal information, object to processing, withdraw consent or complain to a privacy authority. For local records, use the app and device controls above. The developer cannot remotely retrieve or erase your device’s records.</p>
+        <p>Changes to this policy will be reflected on this page with a revised date.</p>
+      </section>
+    </article>
+  </main>
+  <footer><span>Spendwise · Nilesh Kumar</span><a href="#top">Back to top ↑</a></footer>
+</body>
+</html>

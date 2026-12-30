@@ -91,7 +91,7 @@
       <section id="records">
         <h2>Financial records</h2>
         <p>This policy covers Spendwise for Android (com.nileshkumar.spendwise), developed by Nilesh Kumar. Advertising features may not be enabled in every version.</p>
-        <p>Spendwise uses information you enter or import to calculate totals, show spending trends, track budgets and plans, and prepare reminders and reports. It stores the following in local app preferences:</p>
+        <p>Spendwise uses information you enter or import to calculate totals, show spending trends, track budgets and plans, and prepare reminders and reports. It stores the following in the app’s private storage on your device:</p>
         <ul>
           <li>Income and expenses, including amounts, dates, categories, notes and payment method labels.</li>
           <li>Monthly and category budgets, custom category names, savings goals, contributions, recurring bills, debts, instalments and due dates.</li>
@@ -105,16 +105,18 @@
         <p>Spendwise has no developer-operated account or cloud sync service for your records. Information can leave the device in other ways:</p>
         <ul>
           <li><strong>Exports and reports.</strong> When you choose to share, Spendwise opens the Android share menu. A CSV export includes transaction details and notes. A weekly report includes spending totals and insights.</li>
-          <li><strong>Manual backups.</strong> A backup contains transaction and planning records, including participant names, budgets, category settings and currency. It does not include your Spendwise PIN. Import and restore read text you paste into the app.</li>
-          <li><strong>Android backup and transfer.</strong> Depending on your device, Android settings and backup provider, app preferences may be backed up or copied to another device and restored later. This can include financial records and lock settings.</li>
+          <li><strong>Manual backups.</strong> A backup contains transaction and planning records, including participant names, budgets, category settings and currency. It does not include your Spendwise PIN. Backups and CSV exports are shared as files, and a temporary copy of the last shared file stays in Spendwise’s private cache until the app is next opened. Restore reads a file you choose or text you paste; CSV import reads pasted text.</li>
+          <li><strong>Android backup and transfer.</strong> The current version excludes its data from Android cloud backup and device-to-device transfer, so your records do not move to a new phone automatically. Create a manual backup before you change or reset your device. Copies that Android saved from an earlier version of Spendwise may still exist in your backup account.</li>
         </ul>
         <p>Exports, reports and manual backups are readable text, not password-protected files. Choose recipients carefully. Apps and services you select may store or forward copies under their own policies.</p>
       </section>
       <section id="security">
         <h2>Security and reminders</h2>
-        <p>Spendwise relies on Android’s app storage protections. The optional four-digit PIN controls access when the app opens. The PIN itself is stored as text in app preferences. Spendwise does not add a separate layer of encryption to the PIN or financial records. Use a secure device lock and protect your backups.</p>
+        <p>The current version encrypts your financial records, settings and optional four-digit PIN on your device, using a key held in Android Keystore. When you update from an earlier version, Spendwise converts the existing data on first launch and then removes the old unencrypted copy. Earlier versions stored this data unencrypted in app preferences.</p>
+        <p>With the privacy lock on, Spendwise asks for the PIN when you open it or return to it, delays further attempts after repeated wrong entries, and blocks screenshots. The lock does not protect exports or backups you have already shared. Use a secure device lock as well.</p>
+        <p>Because the key never leaves your device, the developer cannot recover your records. Uninstalling, clearing app data, or losing the key or the device makes them unreadable unless you have a manual backup.</p>
         <p>If you enable biometric unlock, Android handles authentication and returns the result to Spendwise. Android may offer your device credential as a fallback. Spendwise does not receive your fingerprint or facial template.</p>
-        <p>For local bill and payment reminders, Spendwise uses Android alarms and may request notification permission. Reminder text can include a bill or debt name and may appear on your lock screen. Control notification visibility in Android settings. Previously scheduled reminders may still appear after you change a record or turn off reminders in the app.</p>
+        <p>For local bill and payment reminders, Spendwise uses Android alarms and may request notification permission. The notification shows only a general message; it does not include bill names, debt names or amounts. Changing records or turning reminders off updates the scheduled reminders.</p>
       </section>
       <section id="advertising">
         <h2>Google advertising</h2>
@@ -143,7 +145,7 @@
         <p>Spendwise does not automatically expire financial records. They remain in local app storage until you delete them, replace them through a restore, or remove the app’s data.</p>
         <ul>
           <li><strong>Individual records:</strong> Swipe a transaction from right to left to delete it. Use the item menu in Plans to delete a plan. Deleting a recurring bill does not erase transactions already created from it.</li>
-          <li><strong>All local data:</strong> In Android settings, open Apps → Spendwise → Storage → Clear storage or Clear data, or uninstall the app. Menu names vary. This removes local records and preferences, including the PIN. Clearing the cache alone does not delete your records.</li>
+          <li><strong>All local data:</strong> In Android settings, open Apps → Spendwise → Storage → Clear storage or Clear data, or uninstall the app. Menu names vary. This permanently removes local records and settings, including the PIN. Clearing the cache alone does not delete your records.</li>
           <li><strong>Other copies:</strong> Separately delete exports, messages and backups from their storage locations. Review Android backup settings to manage saved copies. Restoring a backup can bring deleted information back.</li>
         </ul>
         <p>Deleting local data does not delete information already processed by Google, advertising partners or recipients you chose. Their retention periods depend on their purposes and policies. See <a href="https://policies.google.com/technologies/retention">Google’s retention practices</a> and <a href="https://myaccount.google.com/data-and-privacy">Google Account data and privacy controls</a>.</p>
